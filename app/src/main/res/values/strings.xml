@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RC-N1 Gamepad</string>
+    <string name="a11y_label">RC-N1 Gamepad touch mapping</string>
+    <string name="a11y_description">Turns the DJI RC-N1 sticks and buttons into touches on the on-screen controls of your games. It performs gestures only; it does not read screen content. The foreground app name is used only to switch to the matching controller profile.</string>
+</resources>
